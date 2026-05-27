@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thomas GIA Trainer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- Top bar -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">GIA</div>
+        <div class="brand-text">
+          <div class="brand-title" data-i18n="brand.title">Thomas GIA Trainer</div>
+          <div class="brand-sub" data-i18n="brand.sub">Measuring ability and aptitude</div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-toggle" id="langToggle">
+          <button data-lang="en" class="active">EN</button>
+          <button data-lang="ru">RU</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="view" class="view"></main>
+
+    <footer class="footer">
+      <span data-i18n="footer.note">Practice tool · not affiliated with Thomas International</span>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
